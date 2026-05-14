@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Environment and secrets
+env.d.ts
